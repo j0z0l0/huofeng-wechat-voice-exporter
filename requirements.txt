@@ -1,0 +1,12 @@
+# 运行时依赖
+pilk==0.2.4
+frida==17.17.0
+pycryptodome==3.23.0
+numpy==2.5.2
+zstandard==0.25.0
+
+# 图标生成（可选，仅在重新生成 app.ico 时需要）
+pillow==13.0.0
+
+# 打包（可选，仅在构建 exe 时需要）
+pyinstaller==6.22.3

@@ -1,0 +1,42 @@
+# ---- 密钥与解密数据：绝对不要提交 ----
+_work/
+**/key_windows.txt
+**/decrypted/
+**/silk_dumps/
+**/missing_voices.json
+.wxvoice/
+
+# ---- 构建产物 ----
+build/
+dist/
+*.spec
+发布版/
+output/
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 导出结果与临时文件 ----
+*.silk
+*.wav
+*.mp3
+_s.silk
+_*.tmp
+
+# ---- 内部文档与中间产物（不随开源发布）----
+开发计划.md
+界面预览.png
+品牌标志.png
+logo_256.png
+logo_96.png
